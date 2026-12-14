@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youtube-data-client"
+version = "0.1.0"
+description = "Transcripts, video descriptions and comments from YouTube in one line each. No YouTube API key, no quota."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+authors = [{ name = "Finn" }]
+keywords = ["youtube", "transcript", "subtitles", "description", "comments", "scraper", "api", "sdk"]
+
+[project.urls]
+Homepage = "https://github.com/Codespaceapi/youtube-data-client"
+
+[tool.setuptools]
+packages = ["youtube_data_client"]
+
+[tool.setuptools.package-data]
+youtube_data_client = ["py.typed"]
